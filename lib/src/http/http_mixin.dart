@@ -1,7 +1,7 @@
 // lib/src/http/http_mixin.dart
 import 'package:dio/dio.dart';
 
-/// Configurações da API do app (você pode mover para .env depois).
+/// Configurações da API do app .
 class ApiConfig {
   static const baseUrl = 'https://viacep.com.br';
   static const connectSeconds = 10;
